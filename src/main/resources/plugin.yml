@@ -1,0 +1,9 @@
+name: QuickShopAddonTemplate
+version: '1.0-SNAPSHOT'
+main: com.quickshopcommunity.addon.template.Main
+#Has to be included for folia support
+folia-supported: true
+api-version: '1.20'
+depend:
+  - QuickShop-Hikari
+authors: [ creatorfromhell ]
